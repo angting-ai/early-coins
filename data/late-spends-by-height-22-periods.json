@@ -1,0 +1,2457 @@
+{
+ "note": "Spends at height >= 500,000 of coinbase P2PK outputs in the built Genesis Keyring periods (2016 blocks each). Periods 14-16 were added on 2026-12-04 because they contain the 2026-12-03 coins, so the sample is not random.",
+ "periods": [
+  "06-10080-12095",
+  "07-12096-14111",
+  "08-14112-16127",
+  "09-16128-18143",
+  "10-18144-20159",
+  "11-20160-22175",
+  "12-22176-24191",
+  "14-28224-30239",
+  "15-30240-32255",
+  "16-32256-34271",
+  "35-68544-70559",
+  "36-70560-72575",
+  "40-78624-80639",
+  "44-86688-88703",
+  "45-88704-90719",
+  "46-90720-92735",
+  "48-94752-96767",
+  "49-96768-98783",
+  "58-114912-116927",
+  "68-135072-137087",
+  "69-137088-139103",
+  "70-139104-141119"
+ ],
+ "window_result_500000_978572": {
+  "periods": 22,
+  "blocks_covered": 44352,
+  "window": 26,
+  "compare_from": 500000,
+  "compare_to": 978572,
+  "tx": {
+   "max_in_window": 4,
+   "window_start": 502669,
+   "total_spends_in_period": 94
+  },
+  "outputs": {
+   "max_in_window": 51,
+   "window_start": 502669,
+   "total_spends_in_period": 317
+  },
+  "event_978573_978598": {
+   "tx": 16,
+   "outputs": 16
+  },
+  "tx_window_count_hist": {
+   "1": 83,
+   "2": 8,
+   "3": 2,
+   "4": 1
+  }
+ },
+ "spends": [
+  {
+   "coinbase_height": 87076,
+   "txid": "097bcb9ccc28bcda072f25f64ca86191ab0acade9459f224f1f3400b618b4e47",
+   "vout": 0,
+   "spending_txid": "28c5d2d3eee3316e81a43c743a5640fbb73de77d2911c716b89fd6cec0454937",
+   "spending_height": 500267
+  },
+  {
+   "coinbase_height": 96154,
+   "txid": "719c573eef07125df00a2d1cf8bc6a3ba760a74ad029a48a6d91f3d0fdbbf987",
+   "vout": 0,
+   "spending_txid": "7c40fe0af5679b2767f8dbb1018e28fcd661c17321ea8edee6e4be8679131135",
+   "spending_height": 500267
+  },
+  {
+   "coinbase_height": 31307,
+   "txid": "0a92a7cf6c3f15e78c5919c2854fc13335ad88acf6dc878e95d071d1d4cfa060",
+   "vout": 0,
+   "spending_txid": "fc87f10d7b055fc53c7471c1b373139793dff0de783497681e4f60c3a4de40de",
+   "spending_height": 502669
+  },
+  {
+   "coinbase_height": 29958,
+   "txid": "3904c07ca9f3276a25738c6b6f5696c22ab324418f353479257060b85d6d899e",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 29968,
+   "txid": "a4dc9ec6d5b66e0344f21d5360cb1f93654c5280dd0b8556cd2c8bf1ca4d6171",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 29978,
+   "txid": "8d8f3ea2d393a1cdb9fe209345bae057282a453606a0d6362b98f93f6d2ae42a",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 30100,
+   "txid": "a115273501775264ae60b1a1a7d67f1f2ca9e9d0f39aaa39f1dd24c84a69e8f6",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 30271,
+   "txid": "9c3dbf1282fb63ad9ca55956abe364030681f8c8550b67ebbfa0602743514380",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 30508,
+   "txid": "ad768ca4274b44d1132c29a74ca17d32ae6d6e2e47e35d743d2d1be77c127e74",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 30651,
+   "txid": "94c5a0176be6ada991e1fb426ef31ef14906eae374af5982988ee187d30e0027",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 30733,
+   "txid": "a3ccb819c22f8138785f4bcc88e5ed182d269118a482354799614745319c553f",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 31163,
+   "txid": "6ef7684dcefb596a8c7a877ddf953a7ca264c1f9c5eea6e15f6a2261c9f03066",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 31487,
+   "txid": "9823158fb6e42cc72c8e54431932a66d3e917f46a28281b9304fab31385b802a",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 31533,
+   "txid": "12cc66ff667423a598178959fd4488497590ecbf6197fbcb77d758152d9c2420",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 31543,
+   "txid": "f967e3b906b5211e77fdc2f27068351b99d5459b23b65b70810b1b2430608b11",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 31615,
+   "txid": "a3cd1b90ccf21642279a453680018b5daeb2cb7a4ccfbcce27f1e2d6d7a16a39",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 31635,
+   "txid": "9d333b3a06d0d8defba60a077f8b0e714dd40181778908d642c0f6dc6d5a1f1b",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 33217,
+   "txid": "39eec3d9a18608e20ebf134fe592c4a59f43c5a8c4255cda76d7f7f7662b8aa7",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 33229,
+   "txid": "2904416ac40c2e5f73a9d54ec255664ac4faa55122a545dd5f6347bb2e1c66d8",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 33281,
+   "txid": "9cd5102e2577d1ea7018bff987f7be1d17b898f6405aebf8785e1234571de77d",
+   "vout": 0,
+   "spending_txid": "c5d35d552ea47884649eefb4fdd8168826f6958e2c68b7c36ad1d7281ee5d109",
+   "spending_height": 502670
+  },
+  {
+   "coinbase_height": 30028,
+   "txid": "87fe23ba6c7dfe9f04bf9a0624efd6a37223440435a701eaebf074749e186049",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 30408,
+   "txid": "4432d209c6f06afc8aab802adbc0f1f15b98bb805088a7e669b0b4ac3a86c14a",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 30466,
+   "txid": "e2e67e5db00245332c17e54fe7c5bff0658d3e75adddf270c4292d8b2f096e89",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 30575,
+   "txid": "b8a4bce8daa02b53460c8ff0e8b6048e5c62cd2489a9898ccb5da12772c15f19",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31194,
+   "txid": "f7b6af2414a22b9d64cf0e381491fc9c74f00791ee675d99c6b8a078d61e02d3",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31216,
+   "txid": "41fc8c8a50d822543aac63fd8c6444decf61c66c441371cf815e101cafd1a9a7",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31255,
+   "txid": "75122415e38d01b2333d8b7ff5c7389423d1428bae5fa8e736531da8c2e93b7f",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31316,
+   "txid": "499da69af1113c55ddd97cda52eab9373378fec0f6b6221a61255592834c449e",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31443,
+   "txid": "515be2421724d4fa9e2c47f7d425c11879864f1d5a12dcbd9d7376d7f75b4f10",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31500,
+   "txid": "b40e77fc253a0f5bd28e7115c5f9a8b0b89d464f873f853184d0fd99df7af7ca",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31689,
+   "txid": "8d285c95d474fee9c8c7a196561c861f10c14cd9f3450d6a39a63c108ebf7a1b",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31702,
+   "txid": "56f8d9e505ba23f2b21a81af65222b0aebfbe0dc1a16a74e8e2af3395858ea29",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 31713,
+   "txid": "f5063d2c9e0ed5cd9cbb914efc35b7c525e57c8122a607bce9a7955c6fb35dd2",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 33252,
+   "txid": "edd915893f6a541edf2d907214a20b12dc1b3322053f84d27b1c2520c43d9521",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 33302,
+   "txid": "ac02c4e5efd7816f69eb052cb9b50116258ce64616aaaa8a10929fc04d4443a9",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 33326,
+   "txid": "0fea732675c80a96ac7c25531191a7f51eec21186798e6cb72243d0d6770cf66",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 33345,
+   "txid": "a4fa481de1ecf7a69e085e887da0786c387d12dc10e3b4046120b89924f550d3",
+   "vout": 0,
+   "spending_txid": "ff05793a24944dd2948b8825ab11d3a2dcfdc2c7b76f94c6ac170cb69422e97e",
+   "spending_height": 502675
+  },
+  {
+   "coinbase_height": 29953,
+   "txid": "2b61059511c566e501ab1d37714989a7edbe2be75dfb3198a6e31cee28180632",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 29971,
+   "txid": "7b6b56e2228816e9c76ca74e83c9e8cb909d185669d11eca0e2d30eb2784689c",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30132,
+   "txid": "001ae1b0f9580ba589964f978d9e9cfd48758e9fd05dbccb901516751e18b97d",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30188,
+   "txid": "294df2c0af11aa5172a33e709a97bb8a825859eec10e5e45c2de37009fdbb5b4",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30313,
+   "txid": "d4294c8002a8e3698432070310297af2bcf6da96df43fa54bba8dc17db4186dc",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30530,
+   "txid": "a87bd7051b5febb17349ed7dc11010a2119975f0ea7396e7096d40a706815ef4",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30674,
+   "txid": "cf27d5743c6cc6461bb461cb4e3c0e48d4ab1008ae463d5a524222bd56fdbc80",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30694,
+   "txid": "d570cbd2056a8ec54ed0f35bdf3feeb7295931a51d6b692cdf572e27d3dbce83",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30921,
+   "txid": "55c7311236db0d811c756091edaa55794ec1766e6eb27fd774b19860f5ce01a3",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 30937,
+   "txid": "b381b700f2b8363a28165d627a561fe3e8fa6d54102dfb0a60614628790d802f",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 31236,
+   "txid": "d7b5d3d8ffcfc4e8851a797a2aba34c39520dacf7f7fbc7bcbeedc3a5c379c28",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 31389,
+   "txid": "a995454e8a0ef92dcd116df261e92fcf54bad2d91cc3fb9cc2885843b129857c",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 31423,
+   "txid": "f898c3e575c90c5125e6f68e6f37255ef33ba8a5733e51727a6fdeded9d2a41c",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 31537,
+   "txid": "a6b12686840d4e27a932eac79c0021b37b06939aa50e9aea38b7a11bd4fab8da",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 33213,
+   "txid": "3bc9469b3e60f663da82c9cb8b18cda50ad17ef333f6b5a84d3fe38411180418",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 33261,
+   "txid": "da931e9db37152f7e9b41741c52eac01a61204517f3d806bf49ced39dc205ee9",
+   "vout": 0,
+   "spending_txid": "6ab8e41349944226e595dd7dc83c7d72d48a801ef46557a4aa62072a02bb8f7d",
+   "spending_height": 502678
+  },
+  {
+   "coinbase_height": 29990,
+   "txid": "cf1895e4b3064e765ed8f8c1ca4b64d033abb58e2e80aa7a507fbc40e7f185ed",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 30527,
+   "txid": "8136a763178369362b5e2caf4738a7040d3ac591c1716018d7839a48d3bcbac2",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 30607,
+   "txid": "80c4123bf633cc0b41b1349145fcc5eacc6b36d78da4fd7e17cd730c4e062769",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 30724,
+   "txid": "aecf9a16fe33dc1a765fc75045cff6de3ceaae629e2c2eede64a0be31da2eefa",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 30743,
+   "txid": "d298f3523646e2f1d996ba6cbfe1367f383a53236b7fd97c250955709ef59ddb",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31197,
+   "txid": "ddcede9c5ed37e95b4de6b37333e00acf6ceae9a90e94aceaaf69d66f0cc88fe",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31263,
+   "txid": "6dc81b7f852710ca6227034aae059c6df4bfb4bffb75a202b07fdc2f40d60f74",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31277,
+   "txid": "3f1bd4ba6e3097ba24c53beee87cb01f9bccf1fbcec40d8bc5db96aeb8ed2b06",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31331,
+   "txid": "45ca67717fb25baf61aa6d04dd9fcab372a632b378991bdbf20eeb3ef7fc2227",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31392,
+   "txid": "f7aba81796158db69c0adeb3838b50f62e10a1fef85e2230b7daa9bb8a72dc59",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31621,
+   "txid": "31a67873b5b923065624355f8f9c2d89d0b9f171c7c2866c1e63e837461e1636",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31694,
+   "txid": "a7b53032abf82213e77911e40f07fe3080cc1fe9a203aaa7e1d6f228582dee2c",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 31697,
+   "txid": "a051cb69c819b58ead78cc9ee39cf6b692d4207b13f781f2672e05f037dea1ff",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 33321,
+   "txid": "9771a708a26687d8d2b0df06ecadac044a5992dc9c66f1eb2f45b7e5e23f1ce9",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 33344,
+   "txid": "f80d4c12921d3c1c5f3a7af1ebaf47cc122636ae17877aa711a785dfb016110b",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 33355,
+   "txid": "0972bdc5893ec27819796574f60e48f7e9b4950abc2ce2d5bad89fe54430ffc4",
+   "vout": 0,
+   "spending_txid": "5ff50a071417e146418e01e04f72ead216dbf94cd1e040a415181eb3c90a1f82",
+   "spending_height": 502759
+  },
+  {
+   "coinbase_height": 70918,
+   "txid": "552757eea25e60ceae42cf71c493984deab7be0bd70bffce1aaa3f9988aa9adf",
+   "vout": 0,
+   "spending_txid": "dce36d2a7996e28b1db690d5ddcaf9f321720306b597fb3fe9f3c700a655d514",
+   "spending_height": 503991
+  },
+  {
+   "coinbase_height": 90589,
+   "txid": "70f35b35cc3776db3380e0da4b0c87e65c9472ee60785b686bdcc6e3fbd74da3",
+   "vout": 0,
+   "spending_txid": "3a7b6a845952b18347d5714343a673429f9476a636d19e8c4c4e3b91dacdb290",
+   "spending_height": 504198
+  },
+  {
+   "coinbase_height": 97611,
+   "txid": "648cdcf97e3034c96891220a57462e077e7555447331b366777f95bfb74f6955",
+   "vout": 0,
+   "spending_txid": "7112d0236c3097d3a761e859819a2fd45e4f7088e204fdc930081bd2edd531cd",
+   "spending_height": 507007
+  },
+  {
+   "coinbase_height": 136763,
+   "txid": "c9d69e53380b7d24b01fec6f45db2d2653d57207620b4535d163d7f181fe47a7",
+   "vout": 0,
+   "spending_txid": "7112d0236c3097d3a761e859819a2fd45e4f7088e204fdc930081bd2edd531cd",
+   "spending_height": 507007
+  },
+  {
+   "coinbase_height": 70679,
+   "txid": "3a72b7a670668da2a1afa7ad77de9b59db4cefd2ae555e189e59643e205e6709",
+   "vout": 0,
+   "spending_txid": "ba0b588d260f24622446908462d25779b6f7424bd2450f481454c15ab3d5892d",
+   "spending_height": 508547
+  },
+  {
+   "coinbase_height": 69442,
+   "txid": "573f67c2b4ae8b7ff8c0233c5bcf44d4e3da08811b9d3c8ce53536fb020b0827",
+   "vout": 0,
+   "spending_txid": "bfe9d312cbfc9eaf047bea593c3ba3f788a116bd415d5bead06a8fb8b42d718f",
+   "spending_height": 510551
+  },
+  {
+   "coinbase_height": 68873,
+   "txid": "9fb7e44e3f586742f8c3a03880b2af3e70961fdeff7b777c05d273ed3ff54e9b",
+   "vout": 0,
+   "spending_txid": "7c6f12f10af5b6571641670d63f8acf8f214a5ef4b04a13b3695a187d5952af7",
+   "spending_height": 513833
+  },
+  {
+   "coinbase_height": 69841,
+   "txid": "5031f40fe0fbc94d8908232bb5c1831a39246d558380d14bc8a32a07fcd82816",
+   "vout": 0,
+   "spending_txid": "93a2b441f4c7437750be9f1562a4a9ab89f5ca696c6bf5ff6414f711d9550b5b",
+   "spending_height": 519588
+  },
+  {
+   "coinbase_height": 33784,
+   "txid": "452e2d312a18d907f2ef1ec976b1ed18ef2f5a079ee47037a346f260bad339e2",
+   "vout": 0,
+   "spending_txid": "0260ca8e065224f7089bdec151fad1f7bdf592dedb517fc53431d9c1c2633dae",
+   "spending_height": 519776
+  },
+  {
+   "coinbase_height": 90789,
+   "txid": "e816e540ef8d01a70b9339a6d40647dcbfb190c15625ad6d34e04da1907657fb",
+   "vout": 0,
+   "spending_txid": "51f49ecd9381690c144795b4f4b81378c67ad9dd1781fe0439ee58d0ea0ab38e",
+   "spending_height": 519837
+  },
+  {
+   "coinbase_height": 79052,
+   "txid": "2130aa1317c5880e79d680da39c844e8bc4d725ba6af6ad2388bf1d4976709b5",
+   "vout": 0,
+   "spending_txid": "f7526e699efd041cd99018923f0587f7108275c0e1756316d47c408f787bdef3",
+   "spending_height": 520542
+  },
+  {
+   "coinbase_height": 33538,
+   "txid": "6284dc97c5c923308675e9b0db88210ad61a42815caaf024b07cc0eb9e262c67",
+   "vout": 0,
+   "spending_txid": "b6461753d4c5ef44039ab258991bec3d9ec34fe75c724b33992ee0584125175c",
+   "spending_height": 521167
+  },
+  {
+   "coinbase_height": 33590,
+   "txid": "56102337f6f10161a2286fe1ffb91e353b13a17db6a41c6149574d6dae476528",
+   "vout": 0,
+   "spending_txid": "b6461753d4c5ef44039ab258991bec3d9ec34fe75c724b33992ee0584125175c",
+   "spending_height": 521167
+  },
+  {
+   "coinbase_height": 68603,
+   "txid": "0ac3b016c94f6044a64f2094a5760d7a140775d9e3c41c7284871050d21232c8",
+   "vout": 0,
+   "spending_txid": "55df0d93a8b7f25582702cddaef199b5fdff460ba1edf88d7423aad4c936dbd6",
+   "spending_height": 532404
+  },
+  {
+   "coinbase_height": 71722,
+   "txid": "bbf51b68fa88b3928f6785b204ed1159eb5aec342cc72b83f708af81af70bfc8",
+   "vout": 0,
+   "spending_txid": "696e060c7df9fb6c429153e6b2256572bcb1cb2ea19d036b7ee1269498ff40cb",
+   "spending_height": 537760
+  },
+  {
+   "coinbase_height": 69621,
+   "txid": "624104eb82e54f94bb5a81b77bd523aba2524b5357d1b48ae93fb5ad261667c4",
+   "vout": 0,
+   "spending_txid": "c8f2d0c077851d8c5b643098af4e72a78a129373005494d184f27e1f5dcc569b",
+   "spending_height": 538915
+  },
+  {
+   "coinbase_height": 79978,
+   "txid": "56daa63255fee85cdfa65b0279ccc573960c8f278e20e11c2277777d6b14f9be",
+   "vout": 0,
+   "spending_txid": "3237cd68a8597e0f882da0cf7b3b0bc75a29e95fa6a2d081eb3a1375327170c5",
+   "spending_height": 551383
+  },
+  {
+   "coinbase_height": 115325,
+   "txid": "cb5d69513175ada2eabd4be118621dbd06b21adf8015899a936ac3efa80ade03",
+   "vout": 0,
+   "spending_txid": "a41b483669a4f1bbba283795fe13a1bd50d7fa3386ec673342e0929d27d605a7",
+   "spending_height": 554347
+  },
+  {
+   "coinbase_height": 69951,
+   "txid": "9596d84e671daea6ee965244ca75e204dfa72a471db3cb51dc406fbfeacc2e92",
+   "vout": 0,
+   "spending_txid": "cce3bcccfc4c1973c94ee158af622a88065b4a3ed7fe87166b404ce6a4a62b55",
+   "spending_height": 567828
+  },
+  {
+   "coinbase_height": 97972,
+   "txid": "8d432c241971e25172268765b219d6ed82c3868981a85c9189812b57ddd28912",
+   "vout": 0,
+   "spending_txid": "abaaa8c71870084605af2019b14260d912a7bb211d7823d0dd0811d07a4858eb",
+   "spending_height": 574951
+  },
+  {
+   "coinbase_height": 70022,
+   "txid": "46f8f3143b7b72b96f014ac042a2a9cd83ebe98c7aeb7d52422af05bdc07408d",
+   "vout": 0,
+   "spending_txid": "362abf4d8bc3f4fcb60647d3d1d860d8987e590485362d598be7ff7ce35dc604",
+   "spending_height": 582148
+  },
+  {
+   "coinbase_height": 69302,
+   "txid": "b0d1382b1bea2afa2b1201e3eb3bfe45e2d2a5cf63bb62e814cabbcaab895e45",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 69382,
+   "txid": "2dab9d3f508595cee9df26d1092e96c9bea20fefecd519a05df0453b81958628",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 70086,
+   "txid": "568c62636cad284ebd02f82339773e72b6f119befe53f3129e278ab471435c25",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 70571,
+   "txid": "6b4562cb30b7684db39941025daa3d26a113b635c44e0420005d0c703992d088",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 70698,
+   "txid": "abc963684684cab8aab2c5756d714dacfa7c9f513b28fcc9f6ef68a76c681473",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 79681,
+   "txid": "285c6a3743da10fd781b595e0e350a0a0e4ac73330fcbee5b0aa87f39900ee86",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 87414,
+   "txid": "5157fbc8bb88bf69d0ae610e891edfaee61ecc776973f23f9a3060e556d4a4c9",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 89359,
+   "txid": "270c7e5e1b1b6f804e538ee0a9303aee290616d8daa2991ed9ab3436b97bc199",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 92336,
+   "txid": "12915914a4b4fd636d8c8184258e91ba42ef398c0c3a1c684198a780663d7a7f",
+   "vout": 0,
+   "spending_txid": "0d39b4b1d2ae023a7c5e1fd7856ca37ad479f1face28016a0f98db10db19b391",
+   "spending_height": 582682
+  },
+  {
+   "coinbase_height": 69144,
+   "txid": "3d0b80c9c760fb430fc554d59fce0fe3a1a3e66218a116c80109cf263323295d",
+   "vout": 0,
+   "spending_txid": "74ffacd72c14c1750eda502c193ae1cdbe99615fd6bacaf532e73fb0c10c9b33",
+   "spending_height": 590456
+  },
+  {
+   "coinbase_height": 96098,
+   "txid": "e6590682245384299bfbc20ed4bf9356ad8f87f6b6aea5320786b80f3c557a2f",
+   "vout": 0,
+   "spending_txid": "c2fcb386860858338fb60f5ada02618b8938f1774a08ee35202172189355b279",
+   "spending_height": 601483
+  },
+  {
+   "coinbase_height": 91262,
+   "txid": "913ed7fd1f5aea6619ee14d464bfda86186eca7b642651269e0e5514e2bc20df",
+   "vout": 0,
+   "spending_txid": "c16679b32211521188fb540e4b1e3c5a3470594587a819fbfb3f89620c7ebb6a",
+   "spending_height": 601489
+  },
+  {
+   "coinbase_height": 89862,
+   "txid": "3f22052ae3cdb13f8de4db814e3e2ba0891bbbe1d27eebd492e6a60bfdf44634",
+   "vout": 0,
+   "spending_txid": "e0dacab302226b5eeaaa207a51e19e455eb4567363f3b2e06683f7487768ece6",
+   "spending_height": 601896
+  },
+  {
+   "coinbase_height": 89851,
+   "txid": "b16040a7edeacf04e20ae6d636b60aee970a54d5db9b1382a028ebd04a45a9dd",
+   "vout": 0,
+   "spending_txid": "ac35131a5d2dedc84d1a7d4591888fd1eabdd76139d5689539e2e5ac91468668",
+   "spending_height": 601897
+  },
+  {
+   "coinbase_height": 91195,
+   "txid": "b4b259376e6ec9ee890b59ef575d69e885d3b20d9d6f0d7d8fcb236a15f83b45",
+   "vout": 0,
+   "spending_txid": "423f2d2ef029f1d42c8e907c70b4343b81b2c7ac1405048d5527e6c08295a908",
+   "spending_height": 602278
+  },
+  {
+   "coinbase_height": 94894,
+   "txid": "329037ac2f61c1619c8ef47b44e0247ef9ad099496af3317b3ccbef270e22313",
+   "vout": 0,
+   "spending_txid": "0810b1644cea890aad01564de5e4518ebcddb4c84df0c93223f050d580edee45",
+   "spending_height": 603331
+  },
+  {
+   "coinbase_height": 98283,
+   "txid": "74ac07cd7f8065df4115404ea87f3b722f2e6d21d59f19b833674dc8456cf315",
+   "vout": 0,
+   "spending_txid": "073f577676cb75c6723fcbf1bf8ecd0bb867484d4d71446452c4d1d27cffb470",
+   "spending_height": 604879
+  },
+  {
+   "coinbase_height": 78883,
+   "txid": "78e79c10ef05a0bfb8c20a18f874c565ef8fb98ba39ba181f5fd381a105c83c2",
+   "vout": 0,
+   "spending_txid": "3befd9c401fa4c51692d5534af61b780e42c502393714c387433ca7c161d009c",
+   "spending_height": 605182
+  },
+  {
+   "coinbase_height": 79338,
+   "txid": "55c9f2dd9b8cd634a2c82acf1fba075effe12e02bc32be300ee61da9fa72d293",
+   "vout": 0,
+   "spending_txid": "3befd9c401fa4c51692d5534af61b780e42c502393714c387433ca7c161d009c",
+   "spending_height": 605182
+  },
+  {
+   "coinbase_height": 80139,
+   "txid": "c22e56bf5ee59cec44dff12446dda7f5cc9087933067cb60b341de61db1315d0",
+   "vout": 0,
+   "spending_txid": "3befd9c401fa4c51692d5534af61b780e42c502393714c387433ca7c161d009c",
+   "spending_height": 605182
+  },
+  {
+   "coinbase_height": 86968,
+   "txid": "76e00d770b3a49a023bcd9a01f9266fd301e432b5a7579379e82d3b57d44244c",
+   "vout": 0,
+   "spending_txid": "3befd9c401fa4c51692d5534af61b780e42c502393714c387433ca7c161d009c",
+   "spending_height": 605182
+  },
+  {
+   "coinbase_height": 89964,
+   "txid": "393a9bcdc447f17b6206feabaa530b7db113fdfe8ac5ecc206f4b05539437bc2",
+   "vout": 0,
+   "spending_txid": "6df3b0178525296279e4da48f05652dfa77576f2fc0ce5ca600225d250258e67",
+   "spending_height": 606009
+  },
+  {
+   "coinbase_height": 91067,
+   "txid": "da99dfd8d3bb309b35605e2f8c5141dd55986d64c47bb7cfd65d146fefbfd6aa",
+   "vout": 0,
+   "spending_txid": "e1485afc80828ec75dcd7e3a29b5dc5ef0b2c3c8d9543133bbc736e12b647152",
+   "spending_height": 606009
+  },
+  {
+   "coinbase_height": 68668,
+   "txid": "084b3c6661aff051b0bd7883f1f7106b1f08308847b1b350162ba69b1b249baa",
+   "vout": 0,
+   "spending_txid": "ff64f94a36180a56544164dd933a0b438e1849583dc04c8388a0db193e2d0fd1",
+   "spending_height": 608871
+  },
+  {
+   "coinbase_height": 78750,
+   "txid": "1c489685d4ea637116f1ef3138506e76faf5e959624e40093e9f0a109789ae4c",
+   "vout": 0,
+   "spending_txid": "54aa0aa03fd0dc5f4a6e2c61fc6267e3ae82c36d122d36e0bd6cb1022a154a01",
+   "spending_height": 621146
+  },
+  {
+   "coinbase_height": 79462,
+   "txid": "08a3c150f601b8a0c0ba0887bf2da226fbd8db3fa93c0e8611c26735fb6a2234",
+   "vout": 0,
+   "spending_txid": "54aa0aa03fd0dc5f4a6e2c61fc6267e3ae82c36d122d36e0bd6cb1022a154a01",
+   "spending_height": 621146
+  },
+  {
+   "coinbase_height": 80204,
+   "txid": "e84f9af6479a7fe340fce302f22dd6e462d72b0c4245dba8f4f87df2bf7584a4",
+   "vout": 0,
+   "spending_txid": "54aa0aa03fd0dc5f4a6e2c61fc6267e3ae82c36d122d36e0bd6cb1022a154a01",
+   "spending_height": 621146
+  },
+  {
+   "coinbase_height": 80569,
+   "txid": "a548d16a1896b4d343a4a48dcd18beb7c2ffcd56c727c64fb43e506825e7755a",
+   "vout": 0,
+   "spending_txid": "54aa0aa03fd0dc5f4a6e2c61fc6267e3ae82c36d122d36e0bd6cb1022a154a01",
+   "spending_height": 621146
+  },
+  {
+   "coinbase_height": 89257,
+   "txid": "7746a9d809d61e9afec2cf25d0fd2a753520e2d5c85ea343fbe9a7c0e2ca7692",
+   "vout": 0,
+   "spending_txid": "23048a47e55a9999e2b73f2fbc921c8ff5592608bbeef6872d150e3f92e429f1",
+   "spending_height": 621386
+  },
+  {
+   "coinbase_height": 92442,
+   "txid": "ed9b65e5aa1f083e8a628e0774c0250b9facaea53563af8e077a441edb716f0f",
+   "vout": 0,
+   "spending_txid": "b4b8abc819393850cbfce3f4a25e3fe7ac2b1fa043854349b2823c3d3f2a898a",
+   "spending_height": 627472
+  },
+  {
+   "coinbase_height": 78803,
+   "txid": "85ce7e7f559e2e4b48fa1f87b7daa51d44979ab59fc2487ef35ed7500e1ac407",
+   "vout": 0,
+   "spending_txid": "30aac0c2fd89bce5299344d2f1d8ed2aea5ebe03b662c96fc2d7b70515f238e6",
+   "spending_height": 652204
+  },
+  {
+   "coinbase_height": 79354,
+   "txid": "3d946e74791d5abae16d725911b7da3f972a7921596d58d50a45c50c4702cb08",
+   "vout": 0,
+   "spending_txid": "30aac0c2fd89bce5299344d2f1d8ed2aea5ebe03b662c96fc2d7b70515f238e6",
+   "spending_height": 652204
+  },
+  {
+   "coinbase_height": 80169,
+   "txid": "50af0632a0486a3cdc2255c5944ef3d64b86d0d16e467e3f3cd654e362f95696",
+   "vout": 0,
+   "spending_txid": "30aac0c2fd89bce5299344d2f1d8ed2aea5ebe03b662c96fc2d7b70515f238e6",
+   "spending_height": 652204
+  },
+  {
+   "coinbase_height": 80497,
+   "txid": "63e06da04ba7930ba898deaf849fe63cde08ace7be50075556df7b373ce0c4a9",
+   "vout": 0,
+   "spending_txid": "30aac0c2fd89bce5299344d2f1d8ed2aea5ebe03b662c96fc2d7b70515f238e6",
+   "spending_height": 652204
+  },
+  {
+   "coinbase_height": 90823,
+   "txid": "f5d6c67e5bf802581f0f21e687b18ec70f3a18da3f8f343432f2d1820952889b",
+   "vout": 0,
+   "spending_txid": "656b5b66f287138538b22aaac865dbe85e0a0aecedb09611e5531465bca07d57",
+   "spending_height": 652229
+  },
+  {
+   "coinbase_height": 90642,
+   "txid": "85fb66a417979a16c9c1730dc446ed22056342e18a675eaaebf6f2212a188296",
+   "vout": 0,
+   "spending_txid": "91282cb2edca3ff0134194e0d005d6db2c1d14c44c23ab3f89a73999dc948f7d",
+   "spending_height": 652669
+  },
+  {
+   "coinbase_height": 97760,
+   "txid": "0f840285edd7a0415cc44d4a598f585383d933227ee020e1e2daa5c1f79976ad",
+   "vout": 0,
+   "spending_txid": "8ec664e55279ce43547de1034e919cc5c9c2c09caa4d7c3ca46ce9388368f1a8",
+   "spending_height": 654102
+  },
+  {
+   "coinbase_height": 89770,
+   "txid": "8440d53243c36a0e20c3fafda1473542bf1f362f64b4a2ff352eaf597849df5b",
+   "vout": 0,
+   "spending_txid": "4cc6dfc001fbb08e12fe28c99b977ecf028cdd84dc15f5aadc59a30d39312c5c",
+   "spending_height": 654179
+  },
+  {
+   "coinbase_height": 71521,
+   "txid": "8559f2fd62b55fb86d8089d95612fae4abd457195c7e00fe741fb5cbba88ce62",
+   "vout": 0,
+   "spending_txid": "6239bce93a664edc7c34af2e943028cd2fac679fd1517babac623b0bbc1ec456",
+   "spending_height": 654630
+  },
+  {
+   "coinbase_height": 97342,
+   "txid": "030402cfbf218c0f0c7adc7cb39d5f5aa9d89460abbbbcac247600e8239896b5",
+   "vout": 0,
+   "spending_txid": "946db1f93e924c15f94e7907a77811edde0b98cbaefea007b2e4e1b278a8da56",
+   "spending_height": 655001
+  },
+  {
+   "coinbase_height": 95273,
+   "txid": "68126f26ccaa82fb43a371d640d69775e1b175fed9fc1b17693d3cb0ed4752ff",
+   "vout": 0,
+   "spending_txid": "f54501981e26e7240395527358d2ebd93db76271064879aee097235b4dacbd8e",
+   "spending_height": 655004
+  },
+  {
+   "coinbase_height": 70894,
+   "txid": "7a2f64049575abdd75009912a719ac574b55c560d4e1e17271bdf8f1cecff10f",
+   "vout": 0,
+   "spending_txid": "29dcfc4e7f1da74ea67caf184b3b165cbbd1441b38249ff559edf84ac2238ca7",
+   "spending_height": 655743
+  },
+  {
+   "coinbase_height": 78966,
+   "txid": "1ec704372d5afb8fec0c8f8ecd53f4f050152bc3a0f681ef50ffb7b4ea31e1c2",
+   "vout": 0,
+   "spending_txid": "93a7bb7275bf1452d06b5ca5c4d5e783141d5a8364da75e71e44c9cbb28d37e7",
+   "spending_height": 655788
+  },
+  {
+   "coinbase_height": 79622,
+   "txid": "243f09749a58bbfa93fb0e33e0b4a6f9f8575854b7af1f2d457a153f2f1cf377",
+   "vout": 0,
+   "spending_txid": "93a7bb7275bf1452d06b5ca5c4d5e783141d5a8364da75e71e44c9cbb28d37e7",
+   "spending_height": 655788
+  },
+  {
+   "coinbase_height": 80305,
+   "txid": "ac24aba66c9ccf74bbf0d9ca91e8ee44a7d3724f6f9fd8db2326589dc55a6661",
+   "vout": 0,
+   "spending_txid": "93a7bb7275bf1452d06b5ca5c4d5e783141d5a8364da75e71e44c9cbb28d37e7",
+   "spending_height": 655788
+  },
+  {
+   "coinbase_height": 78737,
+   "txid": "936e23db41f57cde0ab829ba8a83a10a79fd6eabe1287896b39f46485ca725cf",
+   "vout": 0,
+   "spending_txid": "d4fc3460736b0426bdb5eb5eee2925922105ed7236c1470e1fd4b641e8dacf63",
+   "spending_height": 655943
+  },
+  {
+   "coinbase_height": 79066,
+   "txid": "93fe70f9575c3b6e3c0e4fc9a38d49566935ac16535ff2cefab0c27f746fd320",
+   "vout": 0,
+   "spending_txid": "d4fc3460736b0426bdb5eb5eee2925922105ed7236c1470e1fd4b641e8dacf63",
+   "spending_height": 655943
+  },
+  {
+   "coinbase_height": 79575,
+   "txid": "28151004ee815e9cd9bb4bab04e545cf151f62b0b7606750c1a33510c01b5864",
+   "vout": 0,
+   "spending_txid": "d4fc3460736b0426bdb5eb5eee2925922105ed7236c1470e1fd4b641e8dacf63",
+   "spending_height": 655943
+  },
+  {
+   "coinbase_height": 80089,
+   "txid": "120ca0d2d2bd4d907d83941b5ee932cb1e4638ca2285871126755616a331d479",
+   "vout": 0,
+   "spending_txid": "d4fc3460736b0426bdb5eb5eee2925922105ed7236c1470e1fd4b641e8dacf63",
+   "spending_height": 655943
+  },
+  {
+   "coinbase_height": 80518,
+   "txid": "ffe1cc04d08eb90afaa6f249b0f65dc7742842377f1157fd55179febce2d5575",
+   "vout": 0,
+   "spending_txid": "d4fc3460736b0426bdb5eb5eee2925922105ed7236c1470e1fd4b641e8dacf63",
+   "spending_height": 655943
+  },
+  {
+   "coinbase_height": 80603,
+   "txid": "39ef075451e78d564c2f296e50995392cb387988abf19dfdd224d60cd617dd87",
+   "vout": 0,
+   "spending_txid": "1fee59e34eef7be54f3f864544118877f8ec404493425c3cec3db48a2764e9ce",
+   "spending_height": 657709
+  },
+  {
+   "coinbase_height": 78676,
+   "txid": "2100db28f4750eb05e9f24d90d5b5a49749bd2551b8805209dec15d513a11bbb",
+   "vout": 0,
+   "spending_txid": "9db6806babf807c31de043f39a1879ac03ab0be43debe8c185316d7d6946966d",
+   "spending_height": 663167
+  },
+  {
+   "coinbase_height": 78858,
+   "txid": "1858afe5d99a9e894048dfb054d952264647de3d74792c63ed2a2f493c4d811b",
+   "vout": 0,
+   "spending_txid": "9db6806babf807c31de043f39a1879ac03ab0be43debe8c185316d7d6946966d",
+   "spending_height": 663167
+  },
+  {
+   "coinbase_height": 79450,
+   "txid": "231abad0f0a26918311a4e64eaa3b98992fcb38f0ae1029f5b981cfc9c7bd795",
+   "vout": 0,
+   "spending_txid": "9db6806babf807c31de043f39a1879ac03ab0be43debe8c185316d7d6946966d",
+   "spending_height": 663167
+  },
+  {
+   "coinbase_height": 80163,
+   "txid": "7fa3ef11db608ca8a22ee918aa3e620b0d83a703be4738e5966f18763a8ce8be",
+   "vout": 0,
+   "spending_txid": "9db6806babf807c31de043f39a1879ac03ab0be43debe8c185316d7d6946966d",
+   "spending_height": 663167
+  },
+  {
+   "coinbase_height": 78802,
+   "txid": "be01ff1e3c3fb0eaa79f07309fcebabc8f6613462b5e950ffa813082eb4f503b",
+   "vout": 0,
+   "spending_txid": "cd36ab430bef09d3fde061fe29158699d2f9ef16125f4c567450ff01785ae0eb",
+   "spending_height": 664263
+  },
+  {
+   "coinbase_height": 79015,
+   "txid": "50cdc8ccac1edb6757ef596bbd3726826959f7fc7a5ed5d0f83b5e0b24fe9dac",
+   "vout": 0,
+   "spending_txid": "cd36ab430bef09d3fde061fe29158699d2f9ef16125f4c567450ff01785ae0eb",
+   "spending_height": 664263
+  },
+  {
+   "coinbase_height": 79651,
+   "txid": "c540b21ecce495c7f21ae85e0648a8e6a1b11f8a032902c689d871ef20e59015",
+   "vout": 0,
+   "spending_txid": "cd36ab430bef09d3fde061fe29158699d2f9ef16125f4c567450ff01785ae0eb",
+   "spending_height": 664263
+  },
+  {
+   "coinbase_height": 80286,
+   "txid": "da1fb2467ab89aea7b91163c4b1f80266361e304eeb94a348b998717aea8a442",
+   "vout": 0,
+   "spending_txid": "cd36ab430bef09d3fde061fe29158699d2f9ef16125f4c567450ff01785ae0eb",
+   "spending_height": 664263
+  },
+  {
+   "coinbase_height": 78819,
+   "txid": "c20fd5cbe1d4e349fcdfe7fe7be86afe80ab3325b1c049de8bd5ab7ded1e7365",
+   "vout": 0,
+   "spending_txid": "a5a5034ee9803af0886d17ecd0233c75ce12006d3eecd6c53108c5fb4c1218cb",
+   "spending_height": 665371
+  },
+  {
+   "coinbase_height": 79076,
+   "txid": "fa83b7794f383c35514486f044d186830db2652218bb9105223ea1a506b81583",
+   "vout": 0,
+   "spending_txid": "a5a5034ee9803af0886d17ecd0233c75ce12006d3eecd6c53108c5fb4c1218cb",
+   "spending_height": 665371
+  },
+  {
+   "coinbase_height": 80254,
+   "txid": "34c9e9c6fbb1d88463ea02fcc9316859eab7d08a9a69fe1838ccdee5e4fd23d7",
+   "vout": 0,
+   "spending_txid": "a5a5034ee9803af0886d17ecd0233c75ce12006d3eecd6c53108c5fb4c1218cb",
+   "spending_height": 665371
+  },
+  {
+   "coinbase_height": 80478,
+   "txid": "3b0f0be76e656427f87635dcdd6693b044183f6ef48eb481273aa546070207c3",
+   "vout": 0,
+   "spending_txid": "a5a5034ee9803af0886d17ecd0233c75ce12006d3eecd6c53108c5fb4c1218cb",
+   "spending_height": 665371
+  },
+  {
+   "coinbase_height": 87541,
+   "txid": "8b7bbea6eb4a7a9a482741c866800dd9aad6d62647a139b6dc806b27a3b26412",
+   "vout": 0,
+   "spending_txid": "52178a6b698975e0fc9e91e283e86d3ecae8ad1f9502b172e4f8ef74eecc0e79",
+   "spending_height": 666660
+  },
+  {
+   "coinbase_height": 97193,
+   "txid": "0472922e59a735923ad042e996db1c4c10f145993608f5f6808833b18cfe50ce",
+   "vout": 0,
+   "spending_txid": "6e68a0f3f29fc480578f1fe038fa671faf5dd8964a409d88a45d1c07678bd021",
+   "spending_height": 667534
+  },
+  {
+   "coinbase_height": 96525,
+   "txid": "699f6f90f432abf5d7f4931b9ab66358f4f58d4f4867dc93dc1391a50398e141",
+   "vout": 0,
+   "spending_txid": "c821ed235e33e209314c2482981253be993c5fc519a681f3b779feb6ec1cb1c8",
+   "spending_height": 667538
+  },
+  {
+   "coinbase_height": 78887,
+   "txid": "6b673de7723ab260e8e2da7eef659bc0a91467aec47274323b0ec5b802bc9ea3",
+   "vout": 0,
+   "spending_txid": "0c6e6ec0e4ee41e1cb18608f75ce1ef55a23a0a57bca60b9482aacc9de8ed1be",
+   "spending_height": 667558
+  },
+  {
+   "coinbase_height": 79696,
+   "txid": "222b6efa5901cf3dbee82a90b3f116f5384b337bc6a6135e8cd00b033014743a",
+   "vout": 0,
+   "spending_txid": "0c6e6ec0e4ee41e1cb18608f75ce1ef55a23a0a57bca60b9482aacc9de8ed1be",
+   "spending_height": 667558
+  },
+  {
+   "coinbase_height": 80429,
+   "txid": "b16b80fd574aa8ee81ef9a9e2995acf3569fca6317dbfc2bf6d5720073e280bd",
+   "vout": 0,
+   "spending_txid": "0c6e6ec0e4ee41e1cb18608f75ce1ef55a23a0a57bca60b9482aacc9de8ed1be",
+   "spending_height": 667558
+  },
+  {
+   "coinbase_height": 86794,
+   "txid": "c8376b0c851a9d64e3a8079817cb749d14d33f81d55c65c3d521d7dedd92a790",
+   "vout": 0,
+   "spending_txid": "0c6e6ec0e4ee41e1cb18608f75ce1ef55a23a0a57bca60b9482aacc9de8ed1be",
+   "spending_height": 667558
+  },
+  {
+   "coinbase_height": 89818,
+   "txid": "533d93c998ceb6dedeb152846eeb7d9ff554587839ef6d0409025dcb229acee9",
+   "vout": 0,
+   "spending_txid": "ffa4058f6e0e86434c37a46745d1fccbec03b95cc270e5b7d7ca01c3fca0061e",
+   "spending_height": 667629
+  },
+  {
+   "coinbase_height": 78875,
+   "txid": "fb86be190f09db3c93aa7e152e51877e0c4136b03c254e9ac1a854c929941965",
+   "vout": 0,
+   "spending_txid": "98341286b50cd28530ea06598cfe01b52805d67e15e233d4dbe98dc124ef6dd3",
+   "spending_height": 672501
+  },
+  {
+   "coinbase_height": 79459,
+   "txid": "248098b472a452c4f8d9b8210cb0dd31c767d7446c30590cb628d34920fa0c56",
+   "vout": 0,
+   "spending_txid": "98341286b50cd28530ea06598cfe01b52805d67e15e233d4dbe98dc124ef6dd3",
+   "spending_height": 672501
+  },
+  {
+   "coinbase_height": 79895,
+   "txid": "37ae04f79c2326faceba1bcbf6a653d1b3b1c8873a54abc7a311eb447a87bdca",
+   "vout": 0,
+   "spending_txid": "98341286b50cd28530ea06598cfe01b52805d67e15e233d4dbe98dc124ef6dd3",
+   "spending_height": 672501
+  },
+  {
+   "coinbase_height": 80433,
+   "txid": "6952489839ac8a0bfc22cc5f6e469bdf6d40ce360cbc21c432c45f17da7be81a",
+   "vout": 0,
+   "spending_txid": "98341286b50cd28530ea06598cfe01b52805d67e15e233d4dbe98dc124ef6dd3",
+   "spending_height": 672501
+  },
+  {
+   "coinbase_height": 72219,
+   "txid": "45cac13aae41e21b1ccef300473a9f30628ede2bf78d336f52e7a0dede0bce66",
+   "vout": 0,
+   "spending_txid": "ac27470d0580ce5d32a2a805e7bdc04c51ad4483ac994a205e5bb0441ad798b4",
+   "spending_height": 672946
+  },
+  {
+   "coinbase_height": 78946,
+   "txid": "8a6a7a5abf7012ee39dee1d246777b0583eaca6d510cd05e666e339ee8e9bf34",
+   "vout": 0,
+   "spending_txid": "6044188254c4ed3141b0526f30a7b253520f5aaa417b4fc108524061e5dd53d7",
+   "spending_height": 675887
+  },
+  {
+   "coinbase_height": 79718,
+   "txid": "681653ca6cecc3fe7794edbe1a367c5d1f5bc82ed56afb1a8ce12f7818f3bc49",
+   "vout": 0,
+   "spending_txid": "6044188254c4ed3141b0526f30a7b253520f5aaa417b4fc108524061e5dd53d7",
+   "spending_height": 675887
+  },
+  {
+   "coinbase_height": 80529,
+   "txid": "aee139fb2957d92c4289cf62400e481080dcddb2091dab1efb485b6180b1348b",
+   "vout": 0,
+   "spending_txid": "6044188254c4ed3141b0526f30a7b253520f5aaa417b4fc108524061e5dd53d7",
+   "spending_height": 675887
+  },
+  {
+   "coinbase_height": 86818,
+   "txid": "8dcbb2ccf4cac5532d58f8a94442238b93ff612f91d25e395d6cf1f9759b3f9e",
+   "vout": 0,
+   "spending_txid": "6044188254c4ed3141b0526f30a7b253520f5aaa417b4fc108524061e5dd53d7",
+   "spending_height": 675887
+  },
+  {
+   "coinbase_height": 80395,
+   "txid": "e98cd27bc42d328ec88ab1e3a338b24f20b2fff4adc4e49b95261e0cbba28bfa",
+   "vout": 0,
+   "spending_txid": "5b678818b7ba93081314e97c78f8de501910393b0f66524fcc119098ae57f74d",
+   "spending_height": 684464
+  },
+  {
+   "coinbase_height": 79710,
+   "txid": "34e06f9f8a684309bfab7a6fd37543c959cfe4da4176966946c0b5b0a3e1d1ca",
+   "vout": 0,
+   "spending_txid": "af5d0abd7ba84dfca9dfae4b9be0506b45cb248bbbf6bef5abcf0d7469f8a2fc",
+   "spending_height": 685977
+  },
+  {
+   "coinbase_height": 78628,
+   "txid": "b528d458bcbf43f0b698daeaa527f713179dcd3c3edd55d83add52cc6de862bc",
+   "vout": 0,
+   "spending_txid": "3f84c34531e2246fdba45bf7279900375d47bac99b3ba10b6d3b5d32a3cce393",
+   "spending_height": 686865
+  },
+  {
+   "coinbase_height": 78999,
+   "txid": "14020aaf6fffb2365e04878ee35d3d05f5172ec64d817a38e974453d6426b6d1",
+   "vout": 0,
+   "spending_txid": "3f84c34531e2246fdba45bf7279900375d47bac99b3ba10b6d3b5d32a3cce393",
+   "spending_height": 686865
+  },
+  {
+   "coinbase_height": 80130,
+   "txid": "2479bd4e583a356573198163f727e4b7f91bad47e838d4e651739374dc9a60ce",
+   "vout": 0,
+   "spending_txid": "3f84c34531e2246fdba45bf7279900375d47bac99b3ba10b6d3b5d32a3cce393",
+   "spending_height": 686865
+  },
+  {
+   "coinbase_height": 79844,
+   "txid": "44914215f090a10fdf4520579ee3c30fce48a2e9181f559feec2ffa505bb2f95",
+   "vout": 0,
+   "spending_txid": "19971f1cff48600e4399a5e466aae201485fa2d84f4824580b6e7b9561bc7a54",
+   "spending_height": 689612
+  },
+  {
+   "coinbase_height": 138609,
+   "txid": "1f35edfe25b9c49a2f844e19e616d8ec7a836931b7bec538c160c7be63941702",
+   "vout": 0,
+   "spending_txid": "5c07093058bbb4d8739966a1237806c18420cf6fb32349839cf1260df4032b65",
+   "spending_height": 704523
+  },
+  {
+   "coinbase_height": 135522,
+   "txid": "b47c127f8da1ab330648dcab841583f97dbff2719bf3186d0c0b65be8f6e5911",
+   "vout": 0,
+   "spending_txid": "4a3c9c85e12e0127c4489f99662ae99b6647c204c552240e30f60128e4900c15",
+   "spending_height": 705889
+  },
+  {
+   "coinbase_height": 68903,
+   "txid": "f7b91aff34d0130d47790745230d753ebeb5f898c3695ea1faefcc9246e8fa96",
+   "vout": 0,
+   "spending_txid": "60353e38354a761d03e74e97a389ff3f52445523118ccdbf36c1aab1501e47e7",
+   "spending_height": 706461
+  },
+  {
+   "coinbase_height": 138784,
+   "txid": "5d38f0cf03b246af18e7f506a3328f883c43aa792cb4f79c374140b14e9bf084",
+   "vout": 0,
+   "spending_txid": "905299acf1588288527dac71d4d1bd5f095640d3be61cee871dab1c9ea704011",
+   "spending_height": 708786
+  },
+  {
+   "coinbase_height": 78700,
+   "txid": "6a8a5144629e0cf8731adf2b570b7685f71fb8b83945ff8212c1d590f58c9d1a",
+   "vout": 0,
+   "spending_txid": "800e32b8e9d144d61505d0493d4627a750ee65aef21b3a8f1a04aa1c4e719232",
+   "spending_height": 709029
+  },
+  {
+   "coinbase_height": 79334,
+   "txid": "c2642ee808ee8abdab66a93fae586670418280eef7a9091b5bca3718518ff23d",
+   "vout": 0,
+   "spending_txid": "800e32b8e9d144d61505d0493d4627a750ee65aef21b3a8f1a04aa1c4e719232",
+   "spending_height": 709029
+  },
+  {
+   "coinbase_height": 80416,
+   "txid": "8c6f690705d68e66b82a2be55171e92ccdfe203e4e892f5a9480af936de38e80",
+   "vout": 0,
+   "spending_txid": "800e32b8e9d144d61505d0493d4627a750ee65aef21b3a8f1a04aa1c4e719232",
+   "spending_height": 709029
+  },
+  {
+   "coinbase_height": 86792,
+   "txid": "e5a4791023ff6ccc443e6856dd66b6bc5ce8015f7f705e88cea1ef2f3e944274",
+   "vout": 0,
+   "spending_txid": "800e32b8e9d144d61505d0493d4627a750ee65aef21b3a8f1a04aa1c4e719232",
+   "spending_height": 709029
+  },
+  {
+   "coinbase_height": 87252,
+   "txid": "fcf5384721f9ff49931541dcab24220b7a8d07c70c370f0382c38bd097fe2bd8",
+   "vout": 0,
+   "spending_txid": "800e32b8e9d144d61505d0493d4627a750ee65aef21b3a8f1a04aa1c4e719232",
+   "spending_height": 709029
+  },
+  {
+   "coinbase_height": 87547,
+   "txid": "e20921b0333979ce4b5f44556c2b9b7d9bcc338b7d267a4a7a16977069f2ba45",
+   "vout": 0,
+   "spending_txid": "800e32b8e9d144d61505d0493d4627a750ee65aef21b3a8f1a04aa1c4e719232",
+   "spending_height": 709029
+  },
+  {
+   "coinbase_height": 78722,
+   "txid": "407811be8503b4d1e6aa16abeeb8870b8f583f57f9a4350248b7345f7e37759d",
+   "vout": 0,
+   "spending_txid": "b4ace730be56d854506f7fe2e90abff07c8051ef18dfe59e6404962481e52ed7",
+   "spending_height": 709305
+  },
+  {
+   "coinbase_height": 79814,
+   "txid": "88b40a2ba69539085d4d529f94af4e6c6e68b449bf1cc9b39100041d764d135b",
+   "vout": 0,
+   "spending_txid": "b4ace730be56d854506f7fe2e90abff07c8051ef18dfe59e6404962481e52ed7",
+   "spending_height": 709305
+  },
+  {
+   "coinbase_height": 87197,
+   "txid": "a63e00b93924cc0ce310a8f56d6890a23b189e509295c0a0bef4a03e3e92d6b5",
+   "vout": 0,
+   "spending_txid": "b4ace730be56d854506f7fe2e90abff07c8051ef18dfe59e6404962481e52ed7",
+   "spending_height": 709305
+  },
+  {
+   "coinbase_height": 87489,
+   "txid": "8f86b4aa776a406db11b8ea9e221ae66bbaa3464e3aace0cd9431f83ef946683",
+   "vout": 0,
+   "spending_txid": "b4ace730be56d854506f7fe2e90abff07c8051ef18dfe59e6404962481e52ed7",
+   "spending_height": 709305
+  },
+  {
+   "coinbase_height": 87803,
+   "txid": "178d873c04420d3cfd9af4f2e3526ad4f3f21d8e7797d2127fc2a70d26263ebf",
+   "vout": 0,
+   "spending_txid": "b4ace730be56d854506f7fe2e90abff07c8051ef18dfe59e6404962481e52ed7",
+   "spending_height": 709305
+  },
+  {
+   "coinbase_height": 88138,
+   "txid": "36ee9ce31b4c568b7992ae902075a043c067b34645364b14938109a4d0431e6d",
+   "vout": 0,
+   "spending_txid": "b4ace730be56d854506f7fe2e90abff07c8051ef18dfe59e6404962481e52ed7",
+   "spending_height": 709305
+  },
+  {
+   "coinbase_height": 79788,
+   "txid": "4f63db2bd4656df237ab7772b969ff2f832e16ea5ead83bb3bf0fa3ba7fab874",
+   "vout": 0,
+   "spending_txid": "229f5eb01712df73a4da3c382616e87691b658faee6e4017fb57ed05a09af235",
+   "spending_height": 742183
+  },
+  {
+   "coinbase_height": 80095,
+   "txid": "4e98c361be6673e46c39661ceb75832e00e0ddc3aa14a2c561630a6dcdb0736a",
+   "vout": 0,
+   "spending_txid": "229f5eb01712df73a4da3c382616e87691b658faee6e4017fb57ed05a09af235",
+   "spending_height": 742183
+  },
+  {
+   "coinbase_height": 88429,
+   "txid": "5ae527c78059ff69901d803fc8b5e0f36798c52db757dd4feaede886082d5e09",
+   "vout": 0,
+   "spending_txid": "229f5eb01712df73a4da3c382616e87691b658faee6e4017fb57ed05a09af235",
+   "spending_height": 742183
+  },
+  {
+   "coinbase_height": 89558,
+   "txid": "4204b1733880d17ca8b518ab0aa0caf849c4cb5c2098d152d55378e4d7fe8861",
+   "vout": 0,
+   "spending_txid": "fa9477ffad7cbd9249ecc02ebe4662a08455ef6270e9847536325d20c2d2dc73",
+   "spending_height": 768302
+  },
+  {
+   "coinbase_height": 80453,
+   "txid": "a1a7d12945745c4b93c7637e8cd4ba72e2074f06df6afb3aa504606995046c67",
+   "vout": 0,
+   "spending_txid": "8be45d02eb24a614cabc244e2d8ffc665fa625b1f4e7d9bac715b5837135b32b",
+   "spending_height": 769482
+  },
+  {
+   "coinbase_height": 68709,
+   "txid": "0758ea9b6960b8a4301dcf317deadebcdc18f0c9d25751cea3b4c197635337b7",
+   "vout": 0,
+   "spending_txid": "0ea55cb67141ce150b453f8fbe0d6e88f9995ed1fdc696e4bdd39e86664fdcaa",
+   "spending_height": 774546
+  },
+  {
+   "coinbase_height": 71446,
+   "txid": "e8de0bb646f471528a1d78c588f167d77e36b30e1897bf8f12508fe2f90ef806",
+   "vout": 0,
+   "spending_txid": "51948f0e9a7ceaaf6b0337f464c09aaba81dd273d99f9dc475b1d27ebdb660f0",
+   "spending_height": 781697
+  },
+  {
+   "coinbase_height": 68750,
+   "txid": "72cce285f0758056516a09f4d03fba5cebb10920dd96eeb8ec26ba264704d5f7",
+   "vout": 0,
+   "spending_txid": "b3270b47ad38bdadc16b27ffc2827f3ef412fcd1092d32cacca36e2753e0181a",
+   "spending_height": 790951
+  },
+  {
+   "coinbase_height": 78853,
+   "txid": "e703ccd2ce8b3bccf4d39074eadc3818eed6da0e261dce35658c685dc73766d0",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 86995,
+   "txid": "7af56551cce0cabc263334f73bcf25435e9584306c55bfa61ba647a205517ed4",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 87586,
+   "txid": "6a4a015b3ea6704223f7fc4cfe1f040787fa023bd7b6904d8111b48ba6e65b3b",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 88020,
+   "txid": "18cae7b5273db87e599bd929a7bdb1c4c1097581583f9a5dd3c124cfa311678e",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 88829,
+   "txid": "3031a8e4ddfbad1a6e4c0442d840a63782fcf4bb340e952d17eef4bf36657c03",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 89365,
+   "txid": "9c5fc5c65f08e8f222f48ec2fc78c52f73c252ec33795a3daf5253ff8b63c413",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 90420,
+   "txid": "f1d4060df4bf714f8c39422b3db129ece0bc33a2a5f0c56096a88b7e201b8248",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 91326,
+   "txid": "a6b1568125e2c44e66bfc339e4fc94e5092eb2bf17dcbeec496ad9c5bb189c3d",
+   "vout": 0,
+   "spending_txid": "3fdffbf88b67f65fe0d8109c7cb187847ad98c13f0be02147407b00e4b6ec5ec",
+   "spending_height": 819796
+  },
+  {
+   "coinbase_height": 69986,
+   "txid": "922fc885ac43249ca1c211e71db3052b010a4f0cc3bf5707016d802b6444ad55",
+   "vout": 0,
+   "spending_txid": "877b070f69d0814c750dde289f2f020f870d6268d081f01b359d9aa4a72251b2",
+   "spending_height": 820156
+  },
+  {
+   "coinbase_height": 71233,
+   "txid": "2a21ab16d87d3a6c6247ab38eae8c1a1198fe2cc4e394f9341ad45ec8233506a",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 71417,
+   "txid": "31d563b09fef379c69964b3e3403992b9e15dbc90443bf1327730ebb84c1b672",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 71567,
+   "txid": "3f81d8ae8774cfef4119326bb95067c8d7eb2a3f7b877acc8f02bbea025c9101",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 71666,
+   "txid": "98a28679a525c22551392c0fb606647cec66e787ae0f85d9280031ec9c4c715a",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 71823,
+   "txid": "6fb119d1121761edcd874e2e48a61f0e051a999507ebde95f226f04be80ddb5a",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 72036,
+   "txid": "67e49b6bccafe912b71cda7c5d9149f38e1601950b85643da1cec7be5e71715c",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 72223,
+   "txid": "a5963ba9419d51348e724622cae7a7cafffbfece902301bf2b8709886cdf5070",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 72491,
+   "txid": "4605838eda2c33aa19fa2b816a17bf80607d29fe04eeb04c57aea2ba653dd7aa",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 78685,
+   "txid": "71dd7433465387c9c1a605193a00f300130ec573b774b37f1c43662e0e74b2b4",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 79413,
+   "txid": "d0323892b44d6cb82c4aec9c9f0045bd51ecdf43584bc2aee926700c8c71a784",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 80255,
+   "txid": "cc6fc11c009514a412f5eedb27322eb54fdd135ba543a8109725ad8fbc9b912c",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 86979,
+   "txid": "8b234b6873adc40eaa8c8c6b0222be29f88d759fd7ac4cf529a7a33c72b2eabb",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 87440,
+   "txid": "f7db75e3bad52dc10da42f9f0f92a160f7ae22fe1191e97fa2a900646746c075",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 87663,
+   "txid": "1904e6d52d0813a1ebc7205b0eaa46a1e5ba7035d91a368b751047da581e6e39",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 87871,
+   "txid": "5e6c841448b135f1b586b297dee576d6719afdf5c039acc76d4b8eb40e60109b",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 88380,
+   "txid": "3e361748d60fbbde54f995075743464b625d2e1a651353fda07d56e63d4f0186",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 88846,
+   "txid": "3a7aa14eca263515127e5a7e90db9c9ab48222f983fd771225b94bd5e4ee794f",
+   "vout": 0,
+   "spending_txid": "57029b1d8fdea8e4fec72fdd78f89b6d0630cadcc8c03de07e3736aff28ecc5a",
+   "spending_height": 832648
+  },
+  {
+   "coinbase_height": 71897,
+   "txid": "fced78a55ff6263671b86e27265555db0ae174299b9a2a1d3fa72a18cf088962",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 72454,
+   "txid": "8853687178b6e950813ab69bdbe66dc0a7204b0d25fe9f634d9fc2b862dbc904",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 78748,
+   "txid": "641fa2d627c0e4b092be1c7b71dc5144a5c782c45b229ea829e465173fa33e96",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 80001,
+   "txid": "fd859b8a041591c4a759fc5e0a1eba3776739eef2066823a15fa3c2f2f0eb15e",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 87144,
+   "txid": "1de332135629f38008fa06ddd7e1c6e07c4e9c83b153ad3fc910eca5f1f52d0b",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 87851,
+   "txid": "7236c1d1058237d7293e37080a3a21faebf632c36734539d5ddda7bf367d2f51",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 88556,
+   "txid": "03f29c6d54d075c33da0c70d1fc99f47d6452fc40f036a38076bb2984561e65f",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 89314,
+   "txid": "22bb74a459b51985c1bf53e7c164a54a5e9a0e19492c9f40811a8e4faef27f1f",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 91031,
+   "txid": "2dcd0d434687c2530569c8f0d2e9d277462b2a56355e212d52a76df5e3e72640",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 91568,
+   "txid": "94b7903184b22c803a0cf7ab815c095d9ad0a1c0e673cf23697ecdd11631735a",
+   "vout": 0,
+   "spending_txid": "9f69e4b5f7d9330135178f2c6c1c9fbf18dd0803bad346dbe20cd7f451ed4355",
+   "spending_height": 833219
+  },
+  {
+   "coinbase_height": 139290,
+   "txid": "3bdd5a3b5bc025f806b281ad5112ee6b10cba3a7564f21305c5cc1f9b2ed9591",
+   "vout": 0,
+   "spending_txid": "e2deb7ea0a12106c4d52c3291b87076d75353f44ceb6f488c6bf713822cc12ce",
+   "spending_height": 833710
+  },
+  {
+   "coinbase_height": 71723,
+   "txid": "a91d5748ef1b65483a04468802a7f550c5c3a1d9818d07ce5a453db82cb4a785",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 71926,
+   "txid": "8eb14133012cfd690aa17b9850b16adee6a9f301a0ebe26e466d0da38cca9ea8",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 72087,
+   "txid": "136879e7d0e76fa6eb81eed4ad4426bd3f6d1aea812b5c11a2bbb7134f51bc5b",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 72402,
+   "txid": "6d93fda9a534062f8377a7fffbbdbb17598d37263ae43e8242b49a91eeb86c1b",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 72565,
+   "txid": "59e787badf8c50d3b129a796d6a09dbc4c36885612be93465c265db651224f4e",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 78675,
+   "txid": "a0710685f2018a22f987692615dbd52c6d19fa2d41c771869706902b6f48dca7",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 79404,
+   "txid": "c53866d01422d22f32e0f9f008071cb63edb85866e343e78951d21fef544c4c9",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 80167,
+   "txid": "adaace2f2276e2b91e4707505e78961fbe78a526c2b32a1b1f3819e340492449",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 86955,
+   "txid": "7d677118ac4974460ed624053f73b1aedef08a53328e640da45ade2e977bf7bc",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 87441,
+   "txid": "3614f55b016d66d3f241ba1505d9a2ed190ed4d9630517947a9ae1823be0c7bd",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 87688,
+   "txid": "7b7b523babefa4a1020a2ee3e483a3227e6e2f74f9a55084730991b982303c44",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 87930,
+   "txid": "52a989665444d10012da33814ce063671f9eeec9a2a7da8dd536d86282c6993a",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 88315,
+   "txid": "16f5300deb5901d16f5fc37783748e02fd0cebe7ca5c13397bb0c828a18bb501",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 88714,
+   "txid": "b5f60be13fff55adbd773d8a710ffc342b056dc89d86424e65a2cedb9b855865",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 88966,
+   "txid": "ed4b7194693fdcb51b947f137bec598cf5eae7f9e7eaf570b3e61098a296b286",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 89301,
+   "txid": "796dee2fb176410362f0b02e877f3dd6c689ee49562d2f01f71b8d52afe786d2",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 89778,
+   "txid": "49b6ab0ca19807f98c8735200d7c6dfabcc5070f2d3c901f5f48543cc51a910b",
+   "vout": 0,
+   "spending_txid": "b6539dbafcc644a37d320ba572a593dbce7184d8d50ac03b67b9ab96802c5ed0",
+   "spending_height": 836425
+  },
+  {
+   "coinbase_height": 70765,
+   "txid": "f33cae2b91b36ed1211a6b7c6adb5c75ce39c85302bd086854b54afadd333972",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71066,
+   "txid": "8f63782226307b29dd163a75f680bae0fc4178208c441004ecdaa53a825c653c",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71311,
+   "txid": "91155d707d8f759526485c869914b155442b311545c01fef51676cd924cd7a69",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71425,
+   "txid": "e10b123e81b2f2d79026247a4f2a883f3c77e38b4e4ea642f826c62b07862674",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71499,
+   "txid": "8e21b1fe1b011a744867e5a489a77bd76e475e3eb158efe61f315e4933409a89",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71644,
+   "txid": "58a9bec488999701bcd549704a4e9feb54ea55236b15152fb154b9ca93a9ab2b",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71739,
+   "txid": "418b13d24dab3230287bc66ff57ad7d94a4a2a16eb7c31cc1421dfc51bb68828",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 71856,
+   "txid": "db21aee77ecfe2d62f698c9cbc01b2beaf9284533dbcca373783838a09f33e41",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 72052,
+   "txid": "e283366231d6c3e6b793746dc937be4d8af870ba1ca295f4aae1c9da2cc39a2c",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 72314,
+   "txid": "e9c3dc0e068a440eb7a25727ae6dac1cb9a136af13dd4e4d6acf4d120a766107",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 79063,
+   "txid": "0e43ec621c00a2213b3f8d7ad55172d14365ba569943fcbb724925bf2ddd15ac",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 80482,
+   "txid": "cc60908ae781e34810f70d2ccfd62284e376ad86ff8cc4f1bffe014df3de4b40",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 86833,
+   "txid": "735caabd03ff545b6be128dde519ad6ac4e186154c28fd5246635d7550236437",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 87327,
+   "txid": "f6195b7de7cbe7730c1fbdeb55417027b3c15d461f85ebb631d9066fb7e4973c",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 87813,
+   "txid": "183f91db7d14ebd84a6d5774ec5c12696009f9482ca340aac4199c135e90f85e",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 88057,
+   "txid": "34ab2eb7128991afa44d919823fe6fda305320125e6d2621c5abbef5dd42f1c5",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 88586,
+   "txid": "5e5a5391c56fa64bf06261ecac9e0f71c24f7c034492f28d4e8ffe934e371f40",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 89127,
+   "txid": "e596ee4533c558ccfe1061335acf1bab4a0c0f5327817ed3023093835def8548",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 89475,
+   "txid": "f008d2065209b120a37c4065939e4d3f858d83489a64f0ed9b4bc1e485038eda",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 90423,
+   "txid": "7da246cd4a05861ea4134a0b00f60772c1d84113e6ffde03736e29092dfc528a",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 91122,
+   "txid": "89ef19bbc94c1501fe36d9a5e6e91088e451f60e2e37f0f55d7ed5697e02b62f",
+   "vout": 0,
+   "spending_txid": "fe6b7bf8fb618e33c56b80bc35dc3a0ca282f78b72fe707acc521b5ee0ebc702",
+   "spending_height": 844625
+  },
+  {
+   "coinbase_height": 70755,
+   "txid": "25c23408e2250192f1ab06f7be6df8cfe24697173dcc0599bea94cfd66e01d52",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 71087,
+   "txid": "8b3dc5484dce412c6e0f414b3ecdc243b831efa8db15b499b35f9f9d83a98715",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 71305,
+   "txid": "fbe37a0301a36effada2e336794572eaecc140d1d94690d1c4d9e1bb5d785c52",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 71420,
+   "txid": "aebf46ce298c95a5718fbc539452ea64f9c28eab510d28e7e02a391ed2718409",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 71573,
+   "txid": "745dbc36fc14d61d3028c0a58f24d358fb4228387f25134ccf47f5c1b4db5712",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 71733,
+   "txid": "5d554df8502f7c4ca7c0a8116c8afa7581dd10d25cbf28622ed78a8fddd7c770",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 71942,
+   "txid": "61cb1e3d4846cd96a49f8d988045a733bdc1e59b745a2362cb56288b926d4540",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 72077,
+   "txid": "7d4f9d610a58eddfe3dbd8a526ce0c438deeff42e24d214d22f7462edeeaf47e",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 72290,
+   "txid": "6bdc68c1087e0026e16245826a53be4ea76bf4c1d0cc87eb1a140932acd0904d",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 72527,
+   "txid": "a5a56c3689974d4a7fadecd99c1750df918efbc5bd4816157f4ba605ab127e5b",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 78640,
+   "txid": "5593bb159d9e2132d688377a84150bc4fa9952aa4564457ea038023ae5f8a10e",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 79223,
+   "txid": "fceb4bd7dcd7a6c7016da61935355677a8e8ec177bdd15fb6382c0a36632f007",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 80467,
+   "txid": "15d61aa406d1bd13d64f3a6e305a8c6a2cf613dc0d653fed8e36134a7904b965",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 86756,
+   "txid": "8fa63f7b141403c910be90ef08440be1c014bcbafa3530114a293d16ddee3faf",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 87237,
+   "txid": "b2e749157241bc618bcc1154412d2d79b56f0311cfc21557c73878a065bbff03",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 87524,
+   "txid": "1b4246ad062a55e24ce9a61ee8b7cade809829122ab4c523d2090aad7391e048",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 87795,
+   "txid": "6c6d8a9bae2d5ea9c0fcb94ec254523360c12ec14c79c079483202d1f5007768",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 88113,
+   "txid": "5028292d5cfaa01560f9632c815a8762c8e0a175408951152451b885b41e7961",
+   "vout": 0,
+   "spending_txid": "983311045cf0bbf09b9469ed9699585194285494d048a96058e9dd444b33b7ae",
+   "spending_height": 870329
+  },
+  {
+   "coinbase_height": 79743,
+   "txid": "1f8ab751c74c631e272cff48dd52579bd834ffa33f814767081c7562709f159a",
+   "vout": 0,
+   "spending_txid": "32cb941a778ebc2e3f44fe5a0691e19a78a064334e174053fa1b52eb6efee885",
+   "spending_height": 882004
+  },
+  {
+   "coinbase_height": 115773,
+   "txid": "1bc6e0e956e9512a4a6b86a14340435f5c3d87c36b96c58b23ed10c4b9b8bd0b",
+   "vout": 0,
+   "spending_txid": "4fb7c14b6e9de39b21b7a1827f83b409f036565354c0c8823708b953d1fbc508",
+   "spending_height": 899818
+  },
+  {
+   "coinbase_height": 70616,
+   "txid": "007005c81ffef6ccd3184e73ae726baa9749561e0a59b77525a711327fb0b47d",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 70960,
+   "txid": "ecfc888104f3aff1e2930911b36277a41936c88a8f37419bac9bcfecddbed627",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 71297,
+   "txid": "cdadb1f1f9b52bcee9e77bffa3a03f683338575b7bf387f20beb9fb0415d784e",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 71488,
+   "txid": "07f4d262abef72d9721498a932e30f7a831791c6d62c5b408748467e3cc4a260",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 71657,
+   "txid": "81b7c770900e757e4887f6d73ea35938875469fae344701a1ad22c23a7270278",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 71906,
+   "txid": "37177e24a90ac6c528ebf1df762385b512d338cfaa5979b7b626f5eb179ddc8c",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 72118,
+   "txid": "9f8248b5ff84e8e1510b77d0d349eac82d0a8f415ef3447dd7fe70db09289e11",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 72482,
+   "txid": "5cf50dec025f120703273d42f3996f9fe4fd6729c656067d6139d26c912bfe25",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 79134,
+   "txid": "64352a68ec4b2cc41a732e9a2ba0c31c42ca5547b8ba9ca4c24d1215cd11b1c1",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 87006,
+   "txid": "47d788ae5891270361281aa1e9e224a069283ec6059d951eebbdcb2257425eda",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 87549,
+   "txid": "7aa03f1818e4f0b4c94b459af9ee8038d6e76d732f24ac6c782c62f461b2b059",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 87843,
+   "txid": "bef8a858a81f11f374ed5ffb29a3e0995b5882d873751c1e77be6657e7b44c51",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 88390,
+   "txid": "32ddbf5144b7de82045a983bb513cb5a19ac1fdaf5f113b21b3936cf76e8d586",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 88932,
+   "txid": "2213e6e94ddc36f3cce1cb063d5049b14287b5bbad56e2651917bf677ab7ebbc",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 89364,
+   "txid": "79038dce649fb8c547dbaf9211418feb31923a093bbe79dd06abf1c6d991ab5d",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 90167,
+   "txid": "330eceb11efb76a1280abc2fbbf04d92b24163b9c274ce27f044be8aaa3f1f67",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 90835,
+   "txid": "a40f997698b83ab1c50adcec9c4da2931a422ae80aeccef8be1342c070659267",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 91461,
+   "txid": "9c930310facff7a02f98b95ec5ec5676fae4e4af8f9facfe196345076f3e096e",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 91908,
+   "txid": "5eae6e8e34a8a32005fe68fb87895e82262648911e824801968fb74e741c7392",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 95692,
+   "txid": "ad390918ca29e0d6b4c1c93eb269e76c8e9bdfa52e3e3c7d978b89bfd1ee519e",
+   "vout": 0,
+   "spending_txid": "81f87a0b2539bc82d9a5b626f6b3747973948807dfe69d8087187204586f68a3",
+   "spending_height": 931668
+  },
+  {
+   "coinbase_height": 95749,
+   "txid": "3d10cfba7f999c0591127f3ff9f2b85fd575f3798b8d719b50fe7a01b71ad335",
+   "vout": 0,
+   "spending_txid": "ce8f950a96e4f0892ebdb9b0b580ae9100b1e9ff1836e50db4dd73e14c84ab4a",
+   "spending_height": 964063
+  },
+  {
+   "coinbase_height": 78671,
+   "txid": "04716b87dff9e3a961f5ed45fa41484a3a9f5b564c47ffde589aefae5ac077cc",
+   "vout": 0,
+   "spending_txid": "86b1ad86ea540d5da424bbb351dce0a38406ec5b5b7f11f34058265fed1af3b2",
+   "spending_height": 975629
+  },
+  {
+   "coinbase_height": 30692,
+   "txid": "4beb350b2563175427d36c6924bea4faa5fc2f1b251f3ae53e7ba60b3fdc679b",
+   "vout": 0,
+   "spending_txid": "c123066c94dab16ce63f845ab05623b98543fa2a8882c013a6ee9c37e7813efb",
+   "spending_height": 978573
+  },
+  {
+   "coinbase_height": 30102,
+   "txid": "6b4e78a6bec193e42e8fafe6f5e79eec78acfbba8fec3411991a1c95f5481040",
+   "vout": 0,
+   "spending_txid": "f6422ad64e4623109e10df6cc803530f808a0b6f544ca35df17526882dd2eb8a",
+   "spending_height": 978576
+  },
+  {
+   "coinbase_height": 32552,
+   "txid": "d3dbd91a8d9a081f3a2f92b097ddf0afbe7919016c0499080bf2c957622c2ea4",
+   "vout": 0,
+   "spending_txid": "4d4007e5b4146259046335acf45e5b66264723cae842d35bb5e9aa5a96ad3a5e",
+   "spending_height": 978580
+  },
+  {
+   "coinbase_height": 32512,
+   "txid": "1132e7b0e7816b00d77e6762ec35eea76a5b63e3bfa80bb643ded46192f264ba",
+   "vout": 0,
+   "spending_txid": "7cf89236c67321d5b8017086ab7d9094e164307cb4e17ec55858a9e88c49fc8b",
+   "spending_height": 978583
+  },
+  {
+   "coinbase_height": 30629,
+   "txid": "569093825152be1b96ee047143771135a63ba43b2ce4bdb6d3d2f0a1f8463855",
+   "vout": 0,
+   "spending_txid": "8d27b105b70a3cddd72d017118df01668ba07984b0e9159627bd4901b485c58b",
+   "spending_height": 978584
+  },
+  {
+   "coinbase_height": 33888,
+   "txid": "ba7d7852b79766a1c9158b7bc2ede4b0123c804188d71b21c650051a71a9e820",
+   "vout": 0,
+   "spending_txid": "b117b640cdc078b90eded0c9d45aab859ebeb4c7de1fa3dcd22ead94c635e7cb",
+   "spending_height": 978586
+  },
+  {
+   "coinbase_height": 29989,
+   "txid": "a7cbe4194fe2d6459efb7f02fd017faf2ee4ae72df398594bde0ad34e5a562b3",
+   "vout": 0,
+   "spending_txid": "bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7",
+   "spending_height": 978592
+  },
+  {
+   "coinbase_height": 32454,
+   "txid": "d4602fc07701102e5ae82081ac1b2722859eb37e806699fefe592c4b20a0c115",
+   "vout": 0,
+   "spending_txid": "4730872224c0a3125dd208c5bfc7e685e7b9adbe98f89e1531b4ed9a2ced410d",
+   "spending_height": 978592
+  },
+  {
+   "coinbase_height": 30477,
+   "txid": "d4c6adf146340c9ee1b63d5b18e240ad187324c7a8549d33f6489f99456c6401",
+   "vout": 0,
+   "spending_txid": "921fa5988fe0403bd6916aaac95d4a833a1698617156cba059071ef268bf9563",
+   "spending_height": 978593
+  },
+  {
+   "coinbase_height": 33029,
+   "txid": "3d3aa733fac567dbd06ffea38a25716d84572c9a3435dbf72f7755d8d0dcde22",
+   "vout": 0,
+   "spending_txid": "8393deb30813e28fea83b6436d77eebb483c5611084bf146b092e9fddf97850c",
+   "spending_height": 978593
+  },
+  {
+   "coinbase_height": 33278,
+   "txid": "1026f578d45bf4c925883506860cde3dae6c89e926ba92e27475dc57fd895817",
+   "vout": 0,
+   "spending_txid": "69303982300549b674be3f2d4534ac0c4789b393f5554582f819d9793542370e",
+   "spending_height": 978593
+  },
+  {
+   "coinbase_height": 33935,
+   "txid": "de9759a84ba887de849709a129505b5baaea3672e78321c110d5123748dc9e07",
+   "vout": 0,
+   "spending_txid": "db8166ccc8e8a99a87c226e45e349bbd3a496f52b4e4b934950db827d6681032",
+   "spending_height": 978593
+  },
+  {
+   "coinbase_height": 33576,
+   "txid": "5056d4e22459422b3d46bc2f868b6e543fa4a175f7cbef9cf90fdfd60a66975f",
+   "vout": 0,
+   "spending_txid": "3eada1824dca4739f4ca606c92725632a19b33264a91bacdb34a390603052ff8",
+   "spending_height": 978594
+  },
+  {
+   "coinbase_height": 30458,
+   "txid": "4563aa4f05ec95e3fe5e66119c47677463994e9bbfdfd884fb721fa470c79675",
+   "vout": 0,
+   "spending_txid": "3b708ce0bbac772385c4d2f358dd0d9b582dc84bb4072560542e78791c718213",
+   "spending_height": 978598
+  },
+  {
+   "coinbase_height": 32170,
+   "txid": "1c3a769dac84a08f544d422a9372e94868a8f0688b43b51b788cd3b9522aa638",
+   "vout": 0,
+   "spending_txid": "aa003628b38d3aaf427d84769d7395eedca4a977f32a726e6f2054d3ceac1b9a",
+   "spending_height": 978598
+  },
+  {
+   "coinbase_height": 33572,
+   "txid": "46b19d8eb1cc7a89249e4a405a23830ed8b88914be48024d21ec7f9cb1f77e56",
+   "vout": 0,
+   "spending_txid": "72a28d83bb84fb83f3c990018dd4619a779d36e54567051eb1c59f96a936f2c2",
+   "spending_height": 978598
+  },
+  {
+   "coinbase_height": 32168,
+   "txid": "27dcb0fa15e43c5be9231304fe484117341f8011dc1d32cc33f9ada8a0eed754",
+   "vout": 0,
+   "spending_txid": "399db10e473ebbf3103ff0e68ff008570458764f242fbc3a22310f94afa3baf0",
+   "spending_height": 978640
+  },
+  {
+   "coinbase_height": 33621,
+   "txid": "96d718d650a330d7557226a608a495aee01aa81ae6beff47e9f9a70970226070",
+   "vout": 0,
+   "spending_txid": "04797c4563b5b6f4ad4ecc97948ae65dd77c7ebba9fb3eda19ad63b31c27c9bb",
+   "spending_height": 978640
+  },
+  {
+   "coinbase_height": 30415,
+   "txid": "dfc647bf1b4ffbb5d5a39a4ad2bfdc14ebe4991cc1013553737055fda3c19f61",
+   "vout": 0,
+   "spending_txid": "4a2a8659da8ef50e458593f87c2ebb5814a0f7f6f60d773b51e3588591e5444f",
+   "spending_height": 978644
+  },
+  {
+   "coinbase_height": 31884,
+   "txid": "3b7641262ff5f6eb42fe984dd35cf40d877cbebbcc0a0c6ca33f8c5d2270cd48",
+   "vout": 0,
+   "spending_txid": "f4ce406970df9dd9fc2e38f10dd9e533aaba72c2e00d1e1de560dd393718d58a",
+   "spending_height": 978644
+  },
+  {
+   "coinbase_height": 32062,
+   "txid": "a3300302cf3ffb134c0df88978481006bcfe807229b8d3f5a15d75e89540fc90",
+   "vout": 0,
+   "spending_txid": "94b83f916fb43729bd224e70e585ce0df508cfe0ddc836e1cf4b1ffe6fd91900",
+   "spending_height": 978644
+  },
+  {
+   "coinbase_height": 30123,
+   "txid": "028fdea4a4cde01fe5397a221c36079dc7876cbac3ac3a8d63cd03a715fc4e49",
+   "vout": 0,
+   "spending_txid": "c2778225e370e441f4ac234e6d6d94714b35d7535a0ed706e879f1de17a3f253",
+   "spending_height": 978646
+  },
+  {
+   "coinbase_height": 30681,
+   "txid": "84be5140196f52c7e5a9ab2c930878dcd95bb15ba0fcfb5c4d45e149dc78fa03",
+   "vout": 0,
+   "spending_txid": "0639052af7f8a98be2c7b2806211681f5876dbd9db6778c72f0d489c6d836c9d",
+   "spending_height": 978646
+  },
+  {
+   "coinbase_height": 31349,
+   "txid": "b71061762eb25a4567fc6c5bbe5ac0fa9b0405fa440356eaf2e432a447d9c100",
+   "vout": 0,
+   "spending_txid": "12efcb19c43304476d4fe780dcdc2c247a2b28e8eeff9b5daed214b2837975c6",
+   "spending_height": 978646
+  },
+  {
+   "coinbase_height": 32098,
+   "txid": "4291949d7a8d82e218f61215e24f08d96e8eb07a91781ff78f5e33d8afd1f107",
+   "vout": 0,
+   "spending_txid": "fe56a3c121b8b7c9b570e2f051bc892010de640cae5f7354e7bdd5bb4d629540",
+   "spending_height": 978646
+  },
+  {
+   "coinbase_height": 32254,
+   "txid": "792595f3ca918fe87cf92b2e32ec0610d11768559707ac525597722daeed2f34",
+   "vout": 0,
+   "spending_txid": "73d1aafa233c4032f948226127a42e488a135e38d3b589c13d1b3d288e783896",
+   "spending_height": 978647
+  }
+ ]
+}
