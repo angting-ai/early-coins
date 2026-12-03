@@ -1,5 +1,5 @@
 {
- "note": "Spends at height >= 500,000 of coinbase P2PK outputs in the built Genesis Keyring periods (2016 blocks each). Periods 14-16 were added on 2026-12-04 because they contain the 2026-12-03 coins, so the sample is not random.",
+ "note": "Spends at height >= 500,000 of coinbase P2PK outputs in the built Genesis Keyring periods (2016 blocks each). Periods 15-17 (blocks 28,224-34,271; findsatoshi numbering, period n = (n-1)*2016 .. n*2016-1) were added on 2026-12-04 because they contain the 2026-12-03 coins, so the sample is not random.",
  "periods": [
   "06-10080-12095",
   "07-12096-14111",
@@ -8,9 +8,9 @@
   "10-18144-20159",
   "11-20160-22175",
   "12-22176-24191",
-  "14-28224-30239",
-  "15-30240-32255",
-  "16-32256-34271",
+  "15-28224-30239",
+  "16-30240-32255",
+  "17-32256-34271",
   "35-68544-70559",
   "36-70560-72575",
   "40-78624-80639",
